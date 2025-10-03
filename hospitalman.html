@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Hospital Management</title>
+  </head>
+
+  <body class="m-0 p-0 bg-white text-gray-800">
+    
+    <header class="bg-black shadow-sm fixed w-full z-10">
+      <div class="container mx-auto flex items-center justify-between py-4 px-6">
+        
+        <div class="flex items-center space-x-2">
+          <img src="https://healthray.com/wp-content/uploads/2024/02/Healthray-Logo.svg" alt="Logo" class="h-12">
+        </div>
+
+        <!-- Navbar -->
+        <nav class="hidden md:flex space-x-6 font-medium text-white">
+          <a href="#home" class="hover:text-blue-600">Home</a>
+          <a href="#services" class="hover:text-blue-600">Services</a>
+          <a href="#about" class="hover:text-blue-600">About Us</a>
+          <a href="#contact" class="hover:text-blue-600">Contact</a>
+          <a href="#" class="hover:text-blue-600">WordPress</a>
+        </nav>
+
+        <a href="#"
+          class="bg-red-400 hover:bg-blue-700 text-white font-semibold m-1 px-2 py-2 rounded-md shadow-md transition">
+          Logout
+        </a>
+      </div>
+    </header>
+
+    <main id="home" class="pt-20 h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-50 flex items-center">
+      <div class="container mx-auto text-center">
+        <h1 class="text-4xl font-bold text-gray-800 mb-6">Hospital Management System</h1>
+        <p class="text-lg text-gray-600 mb-6">Efficient. Secure. Scalable. A complete solution for hospital operations.</p>
+        <img src="https://www.doctorsapp.in/uploads/blog_image/images/020425_8115_blog_image.jpg"
+          alt="Hospital Management Software"
+          class="rounded-lg shadow-lg mx-auto w-3/4">
+      </div>
+    </main>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-100">
+      <div class="container mx-auto text-center">
+        <h2 class="text-3xl font-bold mb-8">Our Services</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="bg-white shadow-md rounded-lg p-6">
+            <h3 class="text-xl font-semibold mb-2">Patient Management</h3>
+            <p class="text-gray-600">Seamlessly manage patient records, history, and appointments.</p>
+          </div>
+          <div class="bg-white shadow-md rounded-lg p-6">
+            <h3 class="text-xl font-semibold mb-2">Billing & Payments</h3>
+            <p class="text-gray-600">Simplified billing with integrated online payment options.</p>
+          </div>
+          <div class="bg-white shadow-md rounded-lg p-6">
+            <h3 class="text-xl font-semibold mb-2">Doctor Scheduling</h3>
+            <p class="text-gray-600">Easily manage doctors’ schedules and appointments.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-20 bg-white">
+      <div class="container mx-auto text-center">
+        <h2 class="text-3xl font-bold mb-6">About Us</h2>
+        <p class="text-lg text-gray-700 max-w-2xl mx-auto">
+          We are a leading provider of hospital management solutions. Our mission is to help healthcare institutions improve efficiency, reduce paperwork, and provide better patient care through technology.
+        </p>
+        <div class="mt-8 flex justify-center">
+          <img src="https://img.freepik.com/free-vector/health-professional-team-concept-illustration_114360-9847.jpg"
+            alt="About Us" class="rounded-lg shadow-md w-2/3 md:w-1/3">
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-100">
+      <div class="container mx-auto text-center">
+        <h2 class="text-3xl font-bold mb-6">Contact Us</h2>
+        <p class="text-lg text-gray-600 mb-8">Have questions? Reach out to us anytime.</p>
+        <form class="max-w-lg mx-auto bg-white shadow-md rounded-lg p-8">
+          <div class="mb-4">
+            <input type="text" placeholder="Your Name" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+          </div>
+          <div class="mb-4">
+            <input type="email" placeholder="Your Email" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+          </div>
+          <div class="mb-4">
+            <textarea placeholder="Your Message" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+          </div>
+          <button type="submit" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-2 rounded-lg shadow-md">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-6 text-center">
+      <p>© 2025 Hospital Management. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
